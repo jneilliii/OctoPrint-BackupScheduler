@@ -226,7 +226,7 @@ class BackupschedulerPlugin(octoprint.plugin.SettingsPlugin,
 
 	# ~~ BackupPlugin hooks
 
-	def after_backup(self, error):
+	def after_backup(self, error, *args, **kwargs):
 		if error:
 			data = {"notifyTitle": gettext("Backup Failed"),
 					"notifyMessage": gettext(
@@ -386,7 +386,7 @@ class BackupschedulerPlugin(octoprint.plugin.SettingsPlugin,
 				dict(
 					name="Release Candidate",
 					branch="rc",
-					comittish=["rc", "master"],
+					commitish=["rc", "master"],
 				)
 			],
 			# update method: pip

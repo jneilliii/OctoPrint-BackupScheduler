@@ -58,6 +58,7 @@ $(function () {
                 self.notification_popup = new PNotify({
                     title: "Backup Scheduler",
                     text: notifyMessage,
+                    text_escape: true,
                     type: notfiyType,
                     hide: notifyHide,
                     confirm: {
